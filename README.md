@@ -3,7 +3,7 @@
 
 # 语言/Language
 简体中文（zh_CN/zh_Hans/Simplified Chinese）
-这是本项目目前唯一支持的语言。
+> 这是本项目目前唯一支持的语言。
 
 # 协议/License
 - CC BY-ND 4.0，允许在注明出处的情况下进行转载，但不得修改或再分发修改版本。
